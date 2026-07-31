@@ -1,0 +1,57 @@
+; ilan_trio_cent100.mq5 - preset for a ~$100 CENT account, EURUSD
+; Load with: Expert properties -> Inputs -> Load
+; See README.md for the reasoning behind every value.
+;
+; --- General ---
+DisplayOnScreenText=true
+Lots=0.01
+LotExponent=1.85
+lotdecimal=2
+PipStep=50.0
+Turbo=false
+MarioTurbo=true
+MarioTurboFactor=5
+; one grid only - 1.5 and 1.6 are disabled
+NewCycle=true
+NewCycle15=false
+NewCycle16=false
+NewCycleHiLo=true
+PeriodRSI=5
+MM=false
+TakeProfit=100.0
+;
+; --- Risk / capital protection ---
+MaxAccountDrawdownPct=20.0
+MaxDailyLossPct=10.0
+MaxLotPerTrade=0.20
+MaxTotalLots=2.00
+MinMarginLevelPct=300.0
+MaxSpreadPoints=30
+MinPipBufferAfterGrid=100.0
+HaltOnTrip=true
+;
+; --- Promoted controls ---
+UseEquityStop=true
+TotalEquityRisk=20.0
+MaxLots=10
+slip=5.0
+UseTimeOut_Hilo=true
+; (safe: the EA now guards against the zero-initialised expiration flood)
+MaxTradeOpenHours_Hilo=48.0
+UseTimeOut_15=false
+MaxTradeOpenHours_15=48.0
+UseTimeOut_16=false
+MaxTradeOpenHours_16=48.0
+;
+; --- Grid sizes ---
+MaxTrades_Hilo=10
+Stoploss_Hilo=500.0
+MagicNumber_Hilo=11111
+MaxTrades_15=10
+OpenNewTF_15=60
+TimeFrameCloseValue=0
+Stoploss_15=500.0
+g_magic_176_15=12324
+MaxTrades_16=10
+Stoploss_16=500.0
+g_magic_176_16=16794
